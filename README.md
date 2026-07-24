@@ -2,13 +2,14 @@
 
 # 🏦 Bank Loan Analysis
 
-### End-to-End Loan Portfolio Risk & Performance Dashboard
+### Kaggle Dataset • Python Cleaning • SQL Analysis • Power BI Dashboard
 
-*Built with Power BI • SQL • Python*
+*End-to-End Loan Portfolio Risk & Performance Project*
 
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#-dashboard-preview)
-[![SQL](https://img.shields.io/badge/SQL-Queries-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](#-project-structure)
-[![Python](https://img.shields.io/badge/Python-Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-project-structure)
+[![SQL](https://img.shields.io/badge/SQL-Analysis-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](#-project-structure)
+[![Python](https://img.shields.io/badge/Python-Cleaning-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-project-structure)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](#-project-structure)
 
 </div>
 
@@ -16,7 +17,7 @@
 
 ## 📌 Overview
 
-This project analyzes a portfolio of **81,999 loans** to answer one core business question:
+This project analyzes a **Kaggle loan dataset** of **81,999 loans**, following an end-to-end pipeline — **Python cleaning → SQL analysis → Power BI dashboard** — to answer one core business question:
 
 > **"Where is risk concentrated in our loan portfolio, and what should underwriting do about it?"**
 
@@ -187,8 +188,8 @@ A synthesized **Risk Matrix** (Impact × Probability × Priority) with recommend
 
 Bank-Loan-Analysis/
 │
-├── 01-dataset/ # Raw loan data (train/test CSVs)
-├── 02-python/ # Data cleaning script
+├── 01-dataset/ # Kaggle loan dataset (train/test CSVs)
+├── 02-python/ # Python data cleaning script
 ├── 03-sql/ # SQL analysis queries
 ├── 04-power-bi/ # Power BI dashboard (.pbix)
 ├── 05-screenshots/ # Dashboard page exports
@@ -197,14 +198,15 @@ Bank-Loan-Analysis/
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Pipeline & Tech Stack
 
-| Layer | Tool |
-|---|---|
-| Data Cleaning | Python (Pandas) |
-| Querying & Aggregation | SQL |
-| Visualization | Power BI |
-| Version Control | Git & GitHub |
+| Stage | Tool | Description |
+|---|---|---|
+| 📥 Dataset | **Kaggle** | Source loan dataset (train/test CSVs) |
+| 🧹 Cleaning | **Python (Pandas)** | Data cleaning, preprocessing, feature prep |
+| 🔎 Analysis | **SQL** | Querying, aggregation, risk-cut calculations |
+| 📊 Dashboard | **Power BI** | Visualization, risk matrix, insights |
+| 🗃️ Version Control | **Git & GitHub** | Project tracking and hosting |
 
 ---
 
