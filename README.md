@@ -8,7 +8,7 @@
 
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#-dashboard-preview)
 [![SQL](https://img.shields.io/badge/SQL-Analysis-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](#-project-structure)
-[![Python](https://img.shields.io/badge/Python-Cleaning-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-project-structure)
+[![Python](https://img.shields.io/badge/Python-Cleaning-2E8B57?style=for-the-badge&logo=python&logoColor=white)](#-project-structure)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](#-project-structure)
 
 </div>
