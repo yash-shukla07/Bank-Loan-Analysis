@@ -85,7 +85,7 @@ The dashboard moves beyond simple reporting into **risk segmentation and actiona
 
 High-level portfolio health: loan volume, term distribution, income segments, and home ownership breakdown.
 
-![Summary Page](screenshots/summary.png)
+![Summary Page](05-screenshots/summary.png)
 
 </details>
 
@@ -95,7 +95,7 @@ High-level portfolio health: loan volume, term distribution, income segments, an
 
 Bad loan % broken down by purpose, home ownership, and income group — identifying *where* risk concentrates.
 
-![Loan Analysis Page](screenshots/loan_analysis.png)
+![Loan Analysis Page](05-screenshots/loan_analysis.png)
 
 </details>
 
@@ -105,7 +105,7 @@ Bad loan % broken down by purpose, home ownership, and income group — identify
 
 A synthesized **Risk Matrix** (Impact × Probability × Priority) with recommended underwriting actions for each risk factor.
 
-![Key Insights Page](screenshots/insight_section.png)
+![Key Insights Page](05-screenshots/insight_section.png)
 
 </details>
 
@@ -187,12 +187,12 @@ A synthesized **Risk Matrix** (Impact × Probability × Priority) with recommend
 
 Bank-Loan-Analysis/
 │
-├── 📁 dataset/ # Raw loan data
-├── 📁 python/ # Data cleaning & EDA scripts
-├── 📁 sql/ # SQL analysis queries
-├── 📁 04-power-bi/ # Power BI dashboard (.pbix)
-├── 📁 screenshots/ # Dashboard page exports
-└── 📄 README.md
+├── 01-dataset/ # Raw loan data (train/test CSVs)
+├── 02-python/ # Data cleaning script
+├── 03-sql/ # SQL analysis queries
+├── 04-power-bi/ # Power BI dashboard (.pbix)
+├── 05-screenshots/ # Dashboard page exports
+└── README.md
 
 
 ---
@@ -227,7 +227,7 @@ Bank-Loan-Analysis/
 
 ## 🚀 How to View
 
-1. **Quick look:** Browse the `screenshots/` folder for static page exports.
+1. **Quick look:** Browse the `05-screenshots/` folder for static page exports.
 2. **Full interactivity:** Download `04-power-bi/BANK_LOAN_ANALYSIS.pbix` and open in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
 
 ---
@@ -235,12 +235,6 @@ Bank-Loan-Analysis/
 <div align="center">
 
 **Built by [Yash Shukla](https://github.com/yash-shukla07)**
-
-⭐ If this project was useful or interesting, consider starring the repo!
-
-</div>>
-
-Built by Yash Shukla
 
 ⭐ If this project was useful or interesting, consider starring the repo!
 
